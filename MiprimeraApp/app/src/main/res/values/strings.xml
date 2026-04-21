@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">MiprimeraApp</string>
+    <string name="logo">logo dentro de la app</string>
+    <string name="splash">bienvenida de la app</string>
+</resources>
